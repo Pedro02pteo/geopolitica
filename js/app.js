@@ -86,4 +86,4 @@ $('#buscar').addEventListener('input',e=>{const q=e.target.value.trim().toLowerC
   else p.textContent=t});
  docEl.querySelectorAll('details').forEach(d=>{if(q)d.open=!![...d.querySelectorAll('mark')].length});
  $('#resultado').textContent=q?n+(n===1?' párrafo encontrado':' párrafos encontrados'):''});
-sel(2);
+sel(0);
